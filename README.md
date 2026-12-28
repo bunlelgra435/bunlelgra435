@@ -1,16 +1,12 @@
-## Hi there 👋
+### Hey there 👋
 
-<!--
-**bunlelgra435/bunlelgra435** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```python
+name = "Emma Bal"
+role = "Frontend Developer"
+location = "Tallinn, Estonia"
+stack = ["C++", "Lua"]
+learning = ".NET"
+print(name, "-", role, "-", stack)
+```
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently building **a habit tracking app**. Ship small, learn fast.
